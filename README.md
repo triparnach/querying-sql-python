@@ -11,7 +11,7 @@ A beginner data-analysis project using Python, SQLite, SQL, and Pandas to explor
 ## Project files
 
 - notebooks/chinook_analysis.ipynb — executed notebook with SQL, DataFrames, explanations, results, and chart
-- data/Chinook_Sqlite.sqlite — local sample database (not included in Git)
+- data/Chinook_Sqlite.sqlite — included Chinook sample database used by the notebook
 - requirements.txt — Python packages used by the notebook
 
 ## Setup on Windows
@@ -22,7 +22,7 @@ Open PowerShell in this project folder and run these commands one at a time:
     .\.venv\Scripts\Activate.ps1
     python -m pip install -r requirements.txt
 
-Download the [Chinook SQLite database](https://github.com/lerocha/chinook-database/blob/master/ChinookDatabase/DataSources/Chinook_Sqlite.sqlite) and save it as data/Chinook_Sqlite.sqlite. Then start Jupyter from the project folder:
+The Chinook sample database is included at data/Chinook_Sqlite.sqlite. It comes from the [Chinook Database project](https://github.com/lerocha/chinook-database). Start Jupyter from the project folder:
 
     python -m notebook
 
